@@ -2,9 +2,9 @@
 {
     public class NewsItem
     {
-        string Title { get; set; } = "";
-        DateTime Date { get; set; }
-        string Link { get; set; } = "";
+        public string Title { get; set; } = "";
+        public DateTime Date { get; set; }
+        public string Link { get; set; } = "";
 
         public NewsItem(string title, DateTime date, string link)
         {

@@ -34,7 +34,7 @@ namespace Terminal
                 using StreamReader reader = new StreamReader(stream, Encoding.UTF8);
 
                 string json = reader.ReadToEnd();
-                var news = JsonSerializer.Deserialize<List<Class1>>(json);
+                var news = JsonSerializer.Deserialize<List<NewsItem>>(json);
                 dataGrid.ItemsSource = news;
             }
             catch (Exception ex)

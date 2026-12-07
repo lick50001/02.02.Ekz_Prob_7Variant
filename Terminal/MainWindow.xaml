@@ -9,12 +9,12 @@
     <Grid>
         <Grid Margin="10">
             <Grid.RowDefinitions>
-                <RowDefinition Height="auto"/>
+                <RowDefinition Height="Auto"/>
                 <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
 
             <Button Height="40" Content="Обновить" Click="Button_Click_Update"/>
-            <DataGrid x:Name="dataGrid" AutoGenerateColumns="True" IsReadOnly="True"/>
+            <DataGrid Grid.Row="1" x:Name="dataGrid" AutoGenerateColumns="True" IsReadOnly="True"/>
         </Grid>
     </Grid>
 </Window>
